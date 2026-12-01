@@ -795,11 +795,18 @@
          over, turn it into a one-line row at the top of the list below (its card text
          goes into the row's .ws-detail). -->
 
-    <!-- Recordings: pinned above the list so the most useful links are one click away.
+    <!-- Recordings: pinned above the list so the most useful links are one click away,
+         newest first. A recording still to come can sit here as a dashed
+         <div class="ws-pin ws-pin-soon"> card until its link is out.
          Thumbnails are stored locally (cropped from YouTube's hqdefault) so the page makes
          no request to YouTube until someone clicks. -->
     <h4 class="ws-subhead">Watch the recordings</h4>
     <div class="ws-pins">
+      <a class="ws-pin" href="https://www.youtube.com/watch?v=bD736AMGjsQ" target="_blank" rel="noopener">
+        <span class="ws-thumbv"><img src="assets/workshop/recordings/bD736AMGjsQ.jpg" alt="" loading="lazy"><span class="ws-play" aria-hidden="true"></span></span>
+        <span class="ws-pin-title">Organise, Manipulate and Analyse Text Data with Wordflow</span>
+        <span class="ws-pin-meta">ARDC webinar · 26 November 2026 · 54 min on YouTube</span>
+      </a>
       <a class="ws-pin" href="https://youtu.be/ExYVSgvYIes" target="_blank" rel="noopener">
         <span class="ws-thumbv"><img src="assets/workshop/recordings/ExYVSgvYIes.jpg" alt="" loading="lazy"><span class="ws-play" aria-hidden="true"></span></span>
         <span class="ws-pin-title">A full walkthrough: from word clouds to topic models</span>
@@ -810,14 +817,6 @@
         <span class="ws-pin-title">Code your text with an LLM, step by step</span>
         <span class="ws-pin-meta">Online workshop, Session 2 · 28 August 2026 · 1 h 10 min on YouTube</span>
       </a>
-      <!-- ARDC webinar: when the YouTube link is out, turn this into an <a class="ws-pin">
-           like the two above (thumbnail in assets/workshop/recordings/) and add the
-           "Recorded" badge to its row below. -->
-      <div class="ws-pin ws-pin-soon">
-        <span class="ws-thumbv ws-thumb-soon"><span>Recording coming soon</span></span>
-        <span class="ws-pin-title">Organise, Manipulate and Analyse Text Data with Wordflow</span>
-        <span class="ws-pin-meta">ARDC webinar · 26 November 2026</span>
-      </div>
     </div>
 
     <!-- Past workshops and talks: one line each, newest first, grouped by year. Click a
@@ -832,7 +831,7 @@
         <article class="ws-row" id="ardc-webinar-2026-11-26">
           <button class="ws-open" type="button" aria-haspopup="dialog">
             <span class="ws-date">26 Nov</span>
-            <span class="ws-name">Organise, Manipulate and Analyse Text Data with Wordflow</span>
+            <span class="ws-name">Organise, Manipulate and Analyse Text Data with Wordflow <span class="ws-badge">Recorded</span></span>
             <span class="ws-kind">Webinar · hosted by the ARDC</span>
             <span class="ws-more" aria-hidden="true">Details</span>
           </button>
@@ -849,6 +848,7 @@
             </p>
             <p class="meta">Thursday 26 November 2026 · 2:00 – 3:00 pm AEDT · Online · hosted by the ARDC</p>
             <div class="way-links">
+              <a class="chip" href="https://www.youtube.com/watch?v=bD736AMGjsQ" target="_blank" rel="noopener">Recording (YouTube) →</a>
               <a class="chip" href="https://github.com/milysun/wordflow-workshop/blob/ardc_hassi_webinar_2026-11-26/slides/ardc-webinar-wordflow.pdf" target="_blank" rel="noopener">Slides (PDF) →</a>
               <a class="chip" href="https://github.com/milysun/wordflow-workshop/releases/tag/ardc-webinar-2026-11-26" target="_blank" rel="noopener">Slides (PPTX, with the screen recordings) →</a>
               <a class="chip" href="https://ardc.edu.au/event/organise-manipulate-and-analyse-text-data-with-wordflow/" target="_blank" rel="noopener">Event page (ARDC) →</a>
