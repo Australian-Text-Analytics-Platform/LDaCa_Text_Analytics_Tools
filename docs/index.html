@@ -184,6 +184,9 @@
     font-size: 0.98rem; color: #3a3e47;
   }
   .slide-item .cap strong { color: var(--ink); }
+  /* The Wordflow version a recording was made with, so later viewers can tell why their
+     own version looks different. */
+  .cap-ver { white-space: nowrap; color: var(--muted); font-size: 0.86rem; }
   .carousel-btn {
     position: absolute; top: calc(50% - 46px); transform: translateY(-50%);
     width: 46px; height: 46px; border-radius: 50%; border: 1px solid var(--rule);
@@ -670,7 +673,7 @@
           </div>
           <div class="slide-item">
             <div class="shot"><video class="loop" src="assets/clips/frequency-stopwords.mp4" poster="assets/clips/frequency-stopwords-poster.jpg" muted loop playsinline preload="none" aria-label="Frequency: two word clouds; English stop words are switched on, then https, co and rt are right-clicked and disappear"></video><button class="shot-expand" type="button" aria-label="View larger"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"/><path d="M9 21H3v-6"/><path d="m21 3-7 7"/><path d="m3 21 7-7"/></svg></button></div>
-            <div class="cap"><strong>Frequency, with stop words</strong>: switch on a stop-word list and the filler words drop out; right-click any other word to hide it too.</div>
+            <div class="cap"><strong>Frequency, with stop words</strong>: switch on a stop-word list and the filler words drop out; right-click any other word to hide it too. <span class="cap-ver">Wordflow 0.7.21</span></div>
           </div>
           <div class="slide-item">
             <div class="shot"><img src="assets/shots/trends-category.jpg" alt="Trends: stacked bars of tweets per party, split by candidate gender and normalised to 100%" loading="lazy"></div>
@@ -682,7 +685,7 @@
           </div>
           <div class="slide-item">
             <div class="shot"><video class="loop" src="assets/clips/topics-interactions.mp4" poster="assets/clips/topics-interactions-poster.jpg" muted loop playsinline preload="none" aria-label="Topic Modelling: hovering a topic shows a mini word cloud; search terms dim the unrelated topics; clicking a topic opens its passages with topic words highlighted; 44 topics are merged into 15"></video><button class="shot-expand" type="button" aria-label="View larger"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"/><path d="M9 21H3v-6"/><path d="m21 3-7 7"/><path d="m3 21 7-7"/></svg></button></div>
-            <div class="cap"><strong>Topic Modelling, hands on</strong>: hover a topic for its words, search to light up the topics that matter, click one to read its passages, and merge topics into fewer.</div>
+            <div class="cap"><strong>Topic Modelling, hands on</strong>: hover a topic for its words, search to light up the topics that matter, click one to read its passages, and merge topics into fewer. <span class="cap-ver">Wordflow 0.7.21</span></div>
           </div>
           <div class="slide-item">
             <div class="shot"><img src="assets/shots/topics-suggestion.jpg" alt="Topics view showing a suggestion that 45% of documents are Ungrouped, with the settings to change outlined" loading="lazy"></div>
@@ -694,11 +697,11 @@
           </div>
           <div class="slide-item">
             <div class="shot"><video class="clip" src="assets/clips/annotation-code-designer.mp4" poster="assets/clips/annotation-code-designer-poster.jpg" controls muted playsinline preload="none" aria-label="Annotation: the AI Code Designer drafts a codebook of four job-related codes from a short brief"></video><button class="shot-expand" type="button" aria-label="View larger"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"/><path d="M9 21H3v-6"/><path d="m21 3-7 7"/><path d="m3 21 7-7"/></svg></button></div>
-            <div class="cap"><strong>Annotation, step 1: the AI Code Designer</strong> drafts a first codebook from a short brief and a sample of your texts, for you to edit. Click to play (1 min, no sound).</div>
+            <div class="cap"><strong>Annotation, step 1: the AI Code Designer</strong> drafts a first codebook from a short brief and a sample of your texts, for you to edit. Click to play (1 min, no sound). <span class="cap-ver">Wordflow 0.7.21</span></div>
           </div>
           <div class="slide-item">
             <div class="shot"><video class="clip" src="assets/clips/annotation-ai-coding.mp4" poster="assets/clips/annotation-ai-coding-poster.jpg" controls muted playsinline preload="none" aria-label="Annotation: an AI model codes the tweets, then its codes are compared with human coding using Cohen's kappa and a confusion matrix"></video><button class="shot-expand" type="button" aria-label="View larger"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"/><path d="M9 21H3v-6"/><path d="m21 3-7 7"/><path d="m3 21 7-7"/></svg></button></div>
-            <div class="cap"><strong>Annotation, step 2: AI coding, checked</strong>. A model codes the texts, then you compare its codes with your own: Cohen's kappa and a confusion matrix. Click to play (1 min 30 s, no sound).</div>
+            <div class="cap"><strong>Annotation, step 2: AI coding, checked</strong>. A model codes the texts, then you compare its codes with your own: Cohen's kappa and a confusion matrix. Click to play (1 min 30 s, no sound). <span class="cap-ver">Wordflow 0.7.21</span></div>
           </div>
           <div class="slide-item">
             <div class="shot"><img src="assets/shots/project-graph.jpg" alt="A colourful Project graph of corpora, subsets, topic models and codebooks, with the Data Editor below" loading="lazy"></div>
@@ -805,17 +808,17 @@
       <a class="ws-pin" href="https://www.youtube.com/watch?v=bD736AMGjsQ" target="_blank" rel="noopener">
         <span class="ws-thumbv"><img src="assets/workshop/recordings/bD736AMGjsQ.jpg" alt="" loading="lazy"><span class="ws-play" aria-hidden="true"></span></span>
         <span class="ws-pin-title">Organise, Manipulate and Analyse Text Data with Wordflow</span>
-        <span class="ws-pin-meta">ARDC webinar · 26 November 2026 · 54 min on YouTube</span>
+        <span class="ws-pin-meta">ARDC webinar · 26 November 2026 · 54 min on YouTube · Wordflow 0.7.21</span>
       </a>
       <a class="ws-pin" href="https://youtu.be/ExYVSgvYIes" target="_blank" rel="noopener">
         <span class="ws-thumbv"><img src="assets/workshop/recordings/ExYVSgvYIes.jpg" alt="" loading="lazy"><span class="ws-play" aria-hidden="true"></span></span>
         <span class="ws-pin-title">A full walkthrough: from word clouds to topic models</span>
-        <span class="ws-pin-meta">Online workshop, Session 1 · 28 August 2026 · 1 h 22 min on YouTube</span>
+        <span class="ws-pin-meta">Online workshop, Session 1 · 28 August 2026 · 1 h 22 min on YouTube · Wordflow 0.7.6</span>
       </a>
       <a class="ws-pin" href="https://youtu.be/KcjJViYRYX4" target="_blank" rel="noopener">
         <span class="ws-thumbv"><img src="assets/workshop/recordings/KcjJViYRYX4.jpg" alt="" loading="lazy"><span class="ws-play" aria-hidden="true"></span></span>
         <span class="ws-pin-title">Code your text with an LLM, step by step</span>
-        <span class="ws-pin-meta">Online workshop, Session 2 · 28 August 2026 · 1 h 10 min on YouTube</span>
+        <span class="ws-pin-meta">Online workshop, Session 2 · 28 August 2026 · 1 h 10 min on YouTube · Wordflow 0.7.6</span>
       </a>
     </div>
 
@@ -848,7 +851,7 @@
             </p>
             <p class="meta">Thursday 26 November 2026 · 2:00 – 3:00 pm AEDT · Online · hosted by the ARDC</p>
             <div class="way-links">
-              <a class="chip" href="https://www.youtube.com/watch?v=bD736AMGjsQ" target="_blank" rel="noopener">Recording (YouTube) →</a>
+              <a class="chip" href="https://www.youtube.com/watch?v=bD736AMGjsQ" target="_blank" rel="noopener">Recording (YouTube, Wordflow 0.7.21) →</a>
               <a class="chip" href="https://github.com/milysun/wordflow-workshop/blob/ardc_hassi_webinar_2026-11-26/slides/ardc-webinar-wordflow.pdf" target="_blank" rel="noopener">Slides (PDF) →</a>
               <a class="chip" href="https://github.com/milysun/wordflow-workshop/releases/tag/ardc-webinar-2026-11-26" target="_blank" rel="noopener">Slides (PPTX, with the screen recordings) →</a>
               <a class="chip" href="https://ardc.edu.au/event/organise-manipulate-and-analyse-text-data-with-wordflow/" target="_blank" rel="noopener">Event page (ARDC) →</a>
@@ -950,8 +953,8 @@
             </p>
             <p class="meta">Friday 28 August 2026 · 11:00 am – 12:30 pm &amp; 2:00 – 3:30 pm AEST · Zoom · free, all welcome</p>
             <div class="way-links">
-              <a class="chip" href="https://youtu.be/ExYVSgvYIes" target="_blank" rel="noopener">Session 1 recording (YouTube) →</a>
-              <a class="chip" href="https://youtu.be/KcjJViYRYX4" target="_blank" rel="noopener">Session 2 recording (YouTube) →</a>
+              <a class="chip" href="https://youtu.be/ExYVSgvYIes" target="_blank" rel="noopener">Session 1 recording (YouTube, Wordflow 0.7.6) →</a>
+              <a class="chip" href="https://youtu.be/KcjJViYRYX4" target="_blank" rel="noopener">Session 2 recording (YouTube, Wordflow 0.7.6) →</a>
               <a class="chip" href="https://milysun.github.io/wordflow-workshop/#online_workshop_2026-08-28" target="_blank" rel="noopener">Workshop materials →</a>
             </div>
           </div>
